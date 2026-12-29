@@ -113,6 +113,68 @@ Sessions persist in `AsyncStorage` via [`src/lib/supabase.ts`](src/lib/supabase.
 
 ---
 
+## Application Screenshots
+
+*(All screenshots below are sanitized mobile captures from iPhone via Expo Go with personal account names masked.)*
+
+### Reporter Dashboard
+
+Role-adaptive Home screen for Reporters showing personal complaint totals, in-flight tickets, unread alert counts, quick-action shortcuts (`Report New Complaint`, `Browse My Complaints`), and recent submissions.
+
+<p align="center">
+  <img src="screenshots/public/reporter-dashboard.png" alt="FixFlow Mobile Reporter Dashboard" width="320" />
+</p>
+
+### Admin Dashboard
+
+Organization Administrator Home dashboard displaying workspace-wide KPIs (`Org Complaints`, `In Flight`, `Unread Alerts`, `Active Members`), quick navigation to complaints and the team directory, and recent ticket activity.
+
+<p align="center">
+  <img src="screenshots/public/admin-dashboard.png" alt="FixFlow Mobile Admin Dashboard" width="320" />
+</p>
+
+### Admin Complaint Management
+
+Complaint cards view across the organization showing ticket codes, categories, departments, facility locations (`Hostel A · Floor 2 · 201`), priority/status badges, and SLA `OVERDUE` indicators.
+
+<p align="center">
+  <img src="screenshots/public/admin-complaints.png" alt="FixFlow Mobile Admin Complaint Management" width="320" />
+</p>
+
+### Technician Workspace
+
+Technician **Assigned Tasks** queue with `All`, `Pending`, and `Accepted` filters, assignment status badges, linked complaint cards, and quick navigation to update progress or upload repair evidence.
+
+<p align="center">
+  <img src="screenshots/public/technician-tasks.png" alt="FixFlow Mobile Technician Assigned Tasks Workspace" width="320" />
+</p>
+
+### Complaint Details
+
+Detailed complaint view (`FF-0004`) showing ticket metadata, department SLA target, location details, assignment state, `AI Triage Summary`, and role-scoped `Admin Dispatch & Status` controls.
+
+<p align="center">
+  <img src="screenshots/public/complaint-details.png" alt="FixFlow Mobile Complaint Details Screen" width="320" />
+</p>
+
+### Complaint List & Filters
+
+Searchable complaint directory with keyword search (`FF-0001` or title), status filter chips (`All`, `Open`, `Assigned`, `In Progress`, `Verify`, `Resolved`, `Closed`, `Reopened`), and priority filters (`Low`, `Medium`, `High`, `Urgent`).
+
+<p align="center">
+  <img src="screenshots/public/complaint-list.png" alt="FixFlow Mobile Complaint List and Filters" width="320" />
+</p>
+
+### Sign In
+
+Email and password authentication screen backed by Supabase Auth with `AsyncStorage` session persistence, password recovery navigation, and new-account signup access.
+
+<p align="center">
+  <img src="screenshots/public/sign-in.png" alt="FixFlow Mobile Sign In Screen" width="320" />
+</p>
+
+---
+
 ## Installation & Local Setup
 
 ### Prerequisites
